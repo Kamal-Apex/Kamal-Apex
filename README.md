@@ -15,7 +15,7 @@
 
 - 📄 Know about my experiences [https://kamalapex2024.vercel.app/](https://kamalapex2024.vercel.app/)
 
-- ⚡ Fun fact **I run TEAM APEX digital services and have 2 years of mobile repair experience.**
+- ⚡ Fun fact **I run TEAM APEX digital services and love turning ideas into real-world web projects.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
