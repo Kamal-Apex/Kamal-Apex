@@ -1,41 +1,42 @@
-# Hi 👋, I'm Kamal Apex
+<h1 align="center">Hi 👋, I'm Kamal Apex</h1>
+<h3 align="center">Frontend Developer & Founder of TEAM APEX from Afghanistan</h3>
 
-### Frontend Developer | Founder of TEAM APEX  
-From Herat, Afghanistan 🇦🇫
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=kamal-apex&label=Profile%20views&color=0e75b6&style=flat" alt="kamal-apex" /> </p>
 
-I build clean, modern and responsive web applications.  
-Passionate about turning ideas into real projects.
+- 🔭 I’m currently working on [Kamal Apex Portfolio](https://kamalapex2024.vercel.app/)
 
----
+- 👨‍💻 All of my projects are available at [https://kamalapex2024.vercel.app/](https://kamalapex2024.vercel.app/)
 
-### 🔭 Currently Working On
-- Improving my Portfolio  
-- Learning Advanced JavaScript & React  
-- Building real-world frontend projects
+- 🌱 I’m currently learning **Advanced JavaScript, React, and German (B1/B2)**
 
-### 🌱 Currently Learning
-- Advanced JavaScript  
-- React  
-- German (B1/B2)
+- 💬 Ask me about **HTML, CSS, JavaScript, Git, and Front-End basics**
 
-### 💬 Ask Me About
-HTML • CSS • JavaScript • React • Git • Frontend Basics
+- 📫 How to reach me **kamalkamal667k@gmail.com**
 
-### 📫 How to reach me
-- Email: **kamalkamal667k@gmail.com**  
-- Portfolio: [kamalapex2024.vercel.app](https://kamalapex2024.vercel.app/)
+- 📄 Know about my experiences [https://kamalapex2024.vercel.app/](https://kamalapex2024.vercel.app/)
 
----
+- ⚡ Fun fact **I run TEAM APEX digital services and love turning ideas into real-world web projects.**
 
-### 🛠️ Languages & Tools
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://t.me/Team_Apex_Admin" target="_blank">
+  <img align="center" src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Team_Apex_Admin" />
+</a>
+<a href="https://github.com/kamal-apex" target="_blank">
+  <img align="center" src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="kamal-apex" />
+</a>
+<a href="https://instagram.com/kamal_apex" target="_blank">
+  <img align="center" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="kamal_apex" />
+</a>
+</p>
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-### ⚡ Fun Fact
-I run **TEAM APEX** digital services and love turning ideas into real-world web projects.
+<h3 align="left">Languages and Tools:</h3>
+<p align="left">
+<a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a>
+<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a>
+<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a>
+<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a>
+<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
+<a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a>
+</p>
