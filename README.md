@@ -22,6 +22,12 @@
 <a href="https://t.me/Team_Apex_Admin" target="_blank">
   <img align="center" src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Team_Apex_Admin" />
 </a>
+<a href="https://github.com/kamal-apex" target="_blank">
+  <img align="center" src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="kamal-apex" />
+</a>
+<a href="https://instagram.com/kamal_apex" target="_blank">
+  <img align="center" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="kamal_apex" />
+</a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
