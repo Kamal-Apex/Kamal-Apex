@@ -7,7 +7,7 @@
 
 - 👨‍💻 All of my projects are available at [https://kamalapex2024.vercel.app/](https://kamalapex2024.vercel.app/)
 
-- 🌱 I’m currently learning **Advanced JavaScript, React, and German (B1/B2)**
+- 🌱 I’m currently learning **Advanced JavaScript, React**
 
 - 💬 Ask me about **HTML, CSS, JavaScript, Git, and Front-End basics**
 
